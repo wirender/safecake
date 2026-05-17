@@ -1,0 +1,8 @@
+{
+  "name": "Safecake",
+  "short_name": "Safecake",
+  "description": "Focused non-custodial Safenet staking interface.",
+  "theme_color": "#17443a",
+  "background_color": "#fbfaf5",
+  "display": "standalone"
+}

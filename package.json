@@ -1,0 +1,41 @@
+{
+  "name": "safecake",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A focused Safenet staking web app.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "vitest run",
+    "check": "tsc -b --noEmit",
+    "deploy": "pnpm build && wrangler pages deploy dist --project-name safecake --commit-dirty=true",
+    "deploy:preview": "pnpm build && wrangler pages deploy dist --project-name safecake --branch preview --commit-dirty=true"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "5.1.4",
+    "lucide-react": "0.563.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "typescript": "5.9.3",
+    "viem": "2.46.2",
+    "vite": "7.3.1",
+    "wrangler": "^4.92.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.13",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "vitest": "4.0.16"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp",
+      "workerd"
+    ]
+  },
+  "packageManager": "pnpm@11.0.0-rc.0"
+}
